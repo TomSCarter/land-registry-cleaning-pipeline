@@ -87,6 +87,10 @@ Notebooks for parts 1–5 were developed on the 2015–2025 EPC extract, and the
 
 `export_pre_clean.py` produces the input for a Power Query re-implementation of the cleaning stage, in [powerbi_training_log](https://github.com/TomSCarter/powerbi_training_log).
 
+## How this was built
+
+I used Claude as a tutor and reviewer. It suggested approaches, including word-set and subset matching and how to handle ambiguous matches, reviewed my code, and drafted the README and parts of the logs, which I edited. I wrote all the code and made the final decision on each rule. I found the main matching problems through my own checks, such as post-town mismatches and duplicate words being lost from address sets.
+
 ## Licence
 
 Code is MIT licensed. The data is not included and is subject to its own licences (see Data above).
