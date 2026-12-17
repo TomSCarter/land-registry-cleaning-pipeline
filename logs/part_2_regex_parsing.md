@@ -96,7 +96,7 @@
     - Unmatched set contains slightly more expensive (median 370000 vs 365000, mean 663000 vs 513000) sales, that are less likely to be new builds (18% vs 10%) and have slightly older deed_dates (mean = 2019-12-06 vs 2020-07-01).
     - The sale 5 and sale 7 examples show that exact matching of the address tokens is not ideal. They are failing to match due to an additional token in the EPC set (town name). Subset matching would improve this
 
-= Third join (subset matching)
+- Third join (subset matching)
     - Matched on postcode then on PP address_tokens being a subset of EPC address_tokens
     - Gave 105419 matches (77.8% match rate)
     - 975 unique_ids matched to >1 uprn (in EPC set)
